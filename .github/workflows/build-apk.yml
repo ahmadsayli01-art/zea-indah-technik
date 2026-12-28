@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q ZeaIndahTechnikAndroid-project.zip
+        run: unzip -q ZeaIndahTechnikAndroid-project-backup-fixed.zip
 
       - name: Build APK
         working-directory: ZeaIndahTechnikAndroid
