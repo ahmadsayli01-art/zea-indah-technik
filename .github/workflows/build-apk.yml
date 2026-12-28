@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'ZeaIndahTechnik-Android-dengan-build-online.zip'
+      - 'ZeaIndahTechnikAndroid-project.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q ZeaIndahTechnik-Android-dengan-build-online.zip
+        run: unzip -q ZeaIndahTechnikAndroid-project.zip
 
       - name: Build APK
         working-directory: ZeaIndahTechnikAndroid
